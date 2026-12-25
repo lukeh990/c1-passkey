@@ -1,0 +1,15 @@
+{
+  "version": {
+    "license": "MIT"
+  },
+  "categories": {
+    "firefox": ["other"]
+  },
+  "requires_payment": false,
+  "homepage": {
+    "en-US": "https://git.lukeh990.io/luke/c1-passkey"
+  },
+  "support_email": {
+    "en-US": "luke@lukeh990.io"
+  }
+}
